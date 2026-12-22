@@ -1,3 +1,8 @@
 brew "stow"
 brew "git"
 brew "gh"
+brew "starship"
+brew "zoxide"
+brew "fzf"
+brew "fd"
+brew "lla"

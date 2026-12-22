@@ -1,0 +1,23 @@
+add_newline = false
+format = "$directory$git_branch$git_status$character"
+right_format = "$time"
+
+[directory]
+truncation_length = 3
+truncate_to_repo = true
+
+[git_branch]
+format = "[$symbol$branch]($style) "
+
+[git_status]
+format = "([$all_status$ahead_behind]($style) )"
+
+[time]
+disabled = false
+time_format = "%T"
+format = "[$time]($style)"
+style = "dimmed white"
+
+[character]
+success_symbol = "[❯](bold green)"
+error_symbol = "[❯](bold red)"

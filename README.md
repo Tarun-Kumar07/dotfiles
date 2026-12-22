@@ -5,7 +5,7 @@ Personal macOS development environment managed with **GNU Stow**.
 ## Stack Roadmap
 - [x] **Ghostty** — terminal emulator
 - [x] **Git** — global config and ignore rules
-- [ ] **Zsh + Zoxide** — shell, prompt, and smart directory jumping
+- [x] **Zsh + Zoxide** — shell, Starship prompt, fzf, and smart directory jumping
 - [ ] **Tmux** — terminal multiplexer
 - [ ] **Neovim** — editor
 - [ ] **Bootstrap** — automated setup script
@@ -23,6 +23,8 @@ Symlink a specific tool into `$HOME` using Stow:
 ```sh
 stow -t ~ ghostty
 stow -t ~ git
+stow -t ~ zsh
+stow -t ~ starship
 ```
 
 Or remove its symlinks:
