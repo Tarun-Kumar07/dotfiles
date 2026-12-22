@@ -1,0 +1,13 @@
+sort_order = [
+  "running",
+  "config",
+  "zoxide",
+]
+
+[default_session]
+preview_command = "lla -l --icons --color always {}"
+
+[[session]]
+name = "dotfiles"
+path = "~/dev/dotfiles"
+startup_command = "nvim ."

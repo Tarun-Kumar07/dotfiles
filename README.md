@@ -6,7 +6,7 @@ Personal macOS development environment managed with **GNU Stow**.
 - [x] **Ghostty** — terminal emulator
 - [x] **Git** — global config and ignore rules
 - [x] **Zsh + Zoxide** — shell, Starship prompt, fzf, and smart directory jumping
-- [ ] **Tmux** — terminal multiplexer
+- [x] **Tmux** — terminal multiplexer (Catppuccin Mocha + sesh)
 - [ ] **Neovim** — editor
 - [ ] **Bootstrap** — automated setup script
 
@@ -25,6 +25,8 @@ stow -t ~ ghostty
 stow -t ~ git
 stow -t ~ zsh
 stow -t ~ starship
+stow -t ~ tmux
+stow -t ~ sesh
 ```
 
 Or remove its symlinks:

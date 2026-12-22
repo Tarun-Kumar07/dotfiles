@@ -53,4 +53,12 @@ else
   alias la="ls -lAhG"
 fi
 
+if (( $+commands[sesh] && $+commands[fzf] )); then
+  function s() {
+    local session
+    session=$(sesh list -d --icons | fzf --height 60% --reverse --no-sort --ansi --border-label ' sesh ' --prompt '⚡  ' --preview-window 'right:55%' --preview 'sesh preview {}')
+    [[ -n "$session" ]] && sesh connect "$session"
+  }
+fi
+
 [[ -r ~/.zshrc.local ]] && source ~/.zshrc.local
