@@ -10,6 +10,7 @@ vim.lsp.config("*", {
 vim.lsp.enable({
   "lua_ls",
   "pyright",
+  "ruff",
   "clangd",
   "cmake",
   "marksman",
@@ -35,14 +36,5 @@ vim.api.nvim_create_autocmd("LspAttach", {
     map("<space>ca", vim.lsp.buf.code_action)
     map("gl", vim.diagnostic.open_float)
     map("<space>q", vim.diagnostic.setqflist)
-  end,
-})
-
-vim.api.nvim_create_autocmd("BufWritePre", {
-  group = vim.api.nvim_create_augroup("lsp-format", { clear = true }),
-  callback = function(ev)
-    if #vim.lsp.get_clients({ bufnr = ev.buf, method = "textDocument/formatting" }) > 0 then
-      vim.lsp.buf.format({ bufnr = ev.buf, async = false })
-    end
   end,
 })

@@ -41,4 +41,5 @@ vim.pack.add({
   { src = gh("saghen/blink.cmp"), version = vim.version.range("1.*") },
 
   gh("neovim/nvim-lspconfig"),
+  gh("stevearc/conform.nvim"),
 })

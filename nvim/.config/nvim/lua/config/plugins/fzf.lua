@@ -5,7 +5,8 @@ fzf.setup({
   winopts = {
     border = "rounded",
     preview = {
-      layout = "vertical",
+      layout = "horizontal",
+      horizontal = "right:55%",
     },
   },
   files = {
