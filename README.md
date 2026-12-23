@@ -1,38 +1,20 @@
 # Dotfiles
 
-Personal macOS development environment managed with **GNU Stow**.
-
-## Stack Roadmap
-- [x] **Ghostty** — terminal emulator
-- [x] **Git** — global config and ignore rules
-- [x] **Zsh + Zoxide** — shell, Starship prompt, fzf, and smart directory jumping
-- [x] **Tmux** — terminal multiplexer (Catppuccin Mocha + sesh)
-- [ ] **Neovim** — editor
-- [ ] **Bootstrap** — automated setup script
-
-## Applying Configs
-
-Install dependencies with Homebrew:
+1. Install [Homebrew](https://brew.sh).
+2. Install packages:
 
 ```sh
 brew bundle
 ```
 
-Symlink a specific tool into `$HOME` using Stow:
+3. Symlink configs:
 
 ```sh
-stow -t ~ ghostty
-stow -t ~ git
-stow -t ~ zsh
-stow -t ~ starship
-stow -t ~ tmux
-stow -t ~ sesh
+stow -t ~ ghostty git zsh starship tmux sesh nvim
 ```
 
-Or remove its symlinks:
+4. Install [TPM](https://github.com/tmux-plugins/tpm) for tmux plugins (then press `Ctrl+a` + `I` inside tmux):
 
 ```sh
-stow -D -t ~ ghostty
+git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm
 ```
-
-> **Tip:** Press `Cmd+Shift+,` inside Ghostty to reload config changes live.

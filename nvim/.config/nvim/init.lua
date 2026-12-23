@@ -1,0 +1,11 @@
+require("config.options")
+require("config.pack")
+require("config.keymaps")
+
+require("config.plugins.color")
+require("config.plugins.oil")
+require("config.plugins.git")
+require("config.plugins.fzf")
+require("config.plugins.treesitter")
+require("config.plugins.completion")
+require("config.plugins.lsp")
