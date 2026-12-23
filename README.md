@@ -1,13 +1,12 @@
 # Dotfiles
 
-Personal macOS development environment styled with [Catppuccin Mocha](https://catppuccin.com/) and managed with [GNU Stow](https://www.gnu.org/software/stow/).
-
-## Stack
-
-* **Terminal:** [Ghostty](https://ghostty.org/)
-* **Shell & Prompt:** [Zsh](https://www.zsh.org/), [Starship](https://starship.rs/)
-* **Multiplexer:** [Tmux](https://github.com/tmux/tmux), [sesh](https://github.com/joshmedeski/sesh)
-* **Editor:** [Neovim 0.13](https://neovim.io/), with LSP, Linters and Formatters managed in BrewFile
+| Layer               | Tools                                                                                        |
+| ------------------- | -------------------------------------------------------------------------------------------- |
+| **Terminal**        | [Ghostty](https://ghostty.org/)                                                              |
+| **Shell**           | [Zsh](https://www.zsh.org/),                                                                 |
+| **Multiplexer**     | [Tmux](https://github.com/tmux/tmux), [sesh](https://github.com/joshmedeski/sesh)            |
+| **Editor**          | [Neovim 0.13](https://neovim.io/)                                                            |
+| **Theme & Manager** | [Catppuccin Mocha](https://catppuccin.com/) · [GNU Stow](https://www.gnu.org/software/stow/) |
 
 ## Setup
 
@@ -18,10 +17,10 @@ Personal macOS development environment styled with [Catppuccin Mocha](https://ca
 brew bundle
 ```
 
-3. Symlink configs:
+3. Symlink all configs:
 
 ```sh
-stow -t ~ ghostty git zsh starship tmux sesh nvim
+stow -t ~ ghostty git nvim sesh starship tmux zsh
 ```
 
 4. Install [TPM](https://github.com/tmux-plugins/tpm) (then press `Ctrl+a` + `I` inside tmux):
